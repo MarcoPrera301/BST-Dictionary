@@ -7,6 +7,7 @@ import java.util.List;
 
 
 public class TextReader {
+    
     public static List<String> read() {
         Path filePath = Paths.get("texto.txt");
         try {
